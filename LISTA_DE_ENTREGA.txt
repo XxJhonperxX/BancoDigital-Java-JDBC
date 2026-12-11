@@ -1,0 +1,11 @@
+LISTA DE ENTREGA - GA7-220501096-AA2-EV01
+
+[ ] Descomprimir la carpeta.
+[ ] Ejecutar database/banco_digital.sql en MySQL.
+[ ] Configurar DB_USER y DB_PASSWORD de acuerdo con MySQL local.
+[ ] Abrir el proyecto desde la carpeta BancoDigital-Java-JDBC.
+[ ] Ejecutar mvn clean compile y mvn exec:java.
+[ ] Probar registrar, consultar, actualizar y eliminar.
+[ ] Crear repositorio remoto GitHub y subir el proyecto.
+[ ] Reemplazar el marcador de ENLACE_REPOSITORIO.txt con la URL real.
+[ ] Volver a comprimir la carpeta con el nombre solicitado por el SENA.

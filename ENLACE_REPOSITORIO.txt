@@ -1,0 +1,7 @@
+EVIDENCIA GA7-220501096-AA2-EV01
+Proyecto: Banco Digital - Modulo de clientes Java JDBC
+
+Pegue aqui el enlace HTTPS del repositorio GitHub despues de crearlo:
+https://github.com/TU_USUARIO/TU_REPOSITORIO
+
+Nota: El enlace anterior es un marcador de posicion, no un repositorio creado. Cree un repositorio nuevo en GitHub y reemplace esta direccion por la URL real.
